@@ -1,0 +1,10 @@
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+python-multipart==0.0.12
+torch==2.5.1
+torchvision==0.20.1
+transformers==4.46.0
+qwen-vl-utils==0.0.8
+pillow==10.4.0
+accelerate==0.34.0
+EOF
